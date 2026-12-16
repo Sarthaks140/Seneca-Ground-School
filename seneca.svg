@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 302" fill="none" stroke="#225887" stroke-width="1.45" stroke-linejoin="round">
+<title>PA-34-200, plan view with two wing-mounted engines</title>
+<defs>
+ <linearGradient id="body"><stop stop-color="#cce3f4"/><stop offset=".48" stop-color="#fff"/><stop offset="1" stop-color="#cfe4f1"/></linearGradient>
+ <linearGradient id="foil" x2="0" y2="1"><stop stop-color="#d4ebf9"/><stop offset=".3" stop-color="#fff"/><stop offset=".8" stop-color="#eff7fd"/><stop offset="1" stop-color="#bddef4"/></linearGradient>
+ <g id="wing">
+  <path fill="url(#foil)" d="M253 103L36 106q-8 0-8 8l2 50q2 5 9 5l193-2 24-4Z"/>
+  <path d="M31 113l218-2M31 156l180-1m-92 0v14m-79-13v13m4-62v48m87-49v49m17-50v50m69-49v50m-187 4l10 1m83-4v10" stroke-width=".8"/>
+  <path d="M55 155v14m52-13v13m35-14v13m54-13v12M35 129h190" stroke-width=".6" stroke-dasharray="3 3"/>
+  <path fill="#aacde4" d="M154 163l36-2-8 8h-20zM217 155l22 10 3 11-19-6Z"/>
+  <path fill="url(#body)" d="M149 66Q149 57 158 56h21q8 1 9 10l1 42-3 38-9 13h-17l-8-13-4-38Z"/>
+  <path d="M150 90q20 5 38 0m-40 11q21 4 41 0m-36 42h32m-32-76h31M158 102l2 41m20-41-3 41" stroke-width="1"/>
+  <path fill="#376a92" d="M153 59h9v4h-10zm22 0h9l1 4h-10z"/>
+  <path d="M132 53q-4-2 1-3h34l3 2 33-1q5 1 1 3h-35Z" fill="#32668b"/>
+  <path fill="url(#body)" d="M162 56q2-18 6-18t7 18Z"/>
+  <path d="M162 71h13m-13 4h13m-13 4h13m-13 4h13" stroke-width=".8"/>
+ </g>
+</defs>
+<g stroke="#5996c2" stroke-width=".85">
+ <path d="M28 98V14m464 84V14M28 21h464M23 26l10-10m454 10 10-10"/>
+ <path stroke-dasharray="6 4" d="M260 0v302M7 137h506M168 26v160m184-160v160"/>
+ <circle cx="260" cy="137" r="134" stroke-dasharray="3 6"/>
+ <path d="M177 269v22m166-22v22m-166-7h166m-171 5 10-10m156 10 10-10"/>
+</g>
+<use href="#wing"/><use href="#wing" transform="translate(520 0) scale(-1 1)"/>
+<path fill="url(#foil)" d="M260 230l-77 1q-6 1-6 9v15q0 7 7 7h152q7 0 7-7v-15q0-8-6-9z"/>
+<path d="M179 251h162m-144 0v11m126-11v11m-141-28h156" stroke-width=".8"/>
+<path fill="url(#body)" d="M260 36q16 4 21 32l4 38-1 49-12 63-5 39-7 15-7-15-5-39-12-63-1-49 4-38q5-28 21-32Z"/>
+<path fill="#507fa2" d="M238 93l3-11q19-10 38 0l3 11q-21-5-44 0zm-1 5 4-4v20l-4-2zm46 0-4-4v20l4-2zm-46 19 5 3 1 18-5 3zm46 0-5 3-1 18 5 3z"/>
+<path d="M260 77v14m-20-27q20-4 40 0m-36 31h32l-1 44h-30Zm-5 52q20 4 42 0m-40 19h38m-33 28h28m-26 18h24m-22 11h20m-25-115h30" stroke-width=".85"/>
+<path fill="#c6ddea" d="M260 167l5 72-2 27-3 8-3-8-2-27z"/><path d="M260 222v50m-4-23h8"/>
+<g fill="#386e96" font-family="monospace" font-size="11" stroke="none"><text x="270" y="16">38.88 FT</text><text x="31" y="259">PA–34–200</text><text x="31" y="273" opacity=".8">PLAN VIEW</text></g>
+</svg>
