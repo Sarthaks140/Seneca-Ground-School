@@ -1665,8 +1665,8 @@ window.LESSONS=[
   "amt": "FAA-H-8083-32B Powerplant ch. 2, figs. 2-30–2-38",
   "body": [
    "Draw two diaphragms connected by a stem. One side converts the air differential into an opening command; the other converts fuel pressure drop into an opposing force. Label four nodes before trying to explain any transient: Pᵢ, Pᵥ, Pᵤ (inlet/unmetered fuel) and Pₘ (fuel after metering restrictions, before the regulating ball outlet). Downstream delivery pressure is a separate node; do not substitute the cockpit nozzle-pressure indication for Pₘ.",
-   "At a stable operating point above the idle-dominated range, the idealized balance is Aₐ(Pᵢ − Pᵥ) ≈ Aբ(Pᵤ − Pₘ), where Aբ denotes effective fuel diaphragm area. Spring and friction terms are omitted. The ball valve adjusts the outlet from the metered chamber, so Pₘ can move in response to changed demand. The engine-driven pump supplies energy; the regulator converts pressure energy into a controlled metering differential.",
-   "Throttle advance thought experiment: start with a balanced servo. Greater airflow produces a larger air-side force; the ball valve opens farther. Fuel leaving the metered chamber temporarily exceeds inflow, lowering Pₘ. With Pᵤ approximately unchanged, ΔPբ rises. Fuel flow through the upstream metering restriction rises and the fuel diaphragm's counterforce increases. A new balance is established. Notice that Pₘ may fall during this transient while delivered fuel flow rises. Pressure and flow are not interchangeable.",
+   "At a stable operating point above the idle-dominated range, the idealized balance is Aₐ(Pᵢ − Pᵥ) ≈ A_f(Pᵤ − Pₘ), where A_f denotes effective fuel diaphragm area. Spring and friction terms are omitted. The ball valve adjusts the outlet from the metered chamber, so Pₘ can move in response to changed demand. The engine-driven pump supplies energy; the regulator converts pressure energy into a controlled metering differential.",
+   "Throttle advance thought experiment: start with a balanced servo. Greater airflow produces a larger air-side force; the ball valve opens farther. Fuel leaving the metered chamber temporarily exceeds inflow, lowering Pₘ. With Pᵤ approximately unchanged, ΔP_f rises. Fuel flow through the upstream metering restriction rises and the fuel diaphragm's counterforce increases. A new balance is established. Notice that Pₘ may fall during this transient while delivered fuel flow rises. Pressure and flow are not interchangeable.",
    "Throttle retard is the reverse experiment: less airflow weakens the opening force; the ball moves toward its seat, reducing outlet area. The metered chamber pressure rises relative to its previous value, shrinking the fuel differential and reducing metering flow. This does not mean all pressures downstream of the servo rise. Actual pressure histories depend on the pump, restrictions, engine breathing and the dynamic response.",
    "An ideal restriction behaves approximately as Q = C_d A√(2ΔP/ρ). At fixed area and density, a fourfold pressure differential gives twice the volume flow, not four times. An illustrative Pᵤ of 20 psi and Pₘ of 16 psi gives a 4 psi head; dropping Pₘ to 11 psi gives 9 psi head and a theoretical flow ratio √(9/4) = 1.5. These invented values are only a physics exercise; never use them for test-bench settings.",
    "The regulator is negative feedback: if its opening command were unopposed, a tiny change could drive the valve to its stop. Fuel-side feedback opposes the initiating change and stabilizes operation. A leaking diaphragm or contaminated valve is not equivalent to a simple change in throttle. Internal fault results depend on the leak path, pressure relationships and condition of other components."
@@ -1678,7 +1678,7 @@ window.LESSONS=[
    ],
    [
     "Fuel force",
-    "Aբ × (Pᵤ − Pₘ)"
+    "A_f × (Pᵤ − Pₘ)"
    ],
    [
     "Regulator output",
@@ -1708,7 +1708,7 @@ window.LESSONS=[
    ],
    [
     "Why does that increase metered flow?",
-    "It increases ΔPբ across the metering restrictions."
+    "It increases ΔP_f across the metering restrictions."
    ],
    [
     "What force eventually opposes the increased air force?",
@@ -1740,7 +1740,7 @@ window.LESSONS=[
    "Air signal rises",
    "Ball valve opens",
    "Pₘ falls transiently",
-   "ΔPբ increases",
+   "ΔP_f increases",
    "Fuel force rises",
    "New equilibrium"
   ]
